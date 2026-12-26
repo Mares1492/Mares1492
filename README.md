@@ -1,7 +1,7 @@
 - 👋 Hi, I’m Mares
 - 👀 I’m interested in JS, Svelte, React, Node.js, Pixi.js, C, C++, Python, Godot and GameDev in general.
 - 🎮 Creating my own action RPG atm
-- 🤘 Also learning Golang
+- 🤘 Also actively learning Platform and Security
 - 🎓 Bachelor of Computer Science
 - :alien: Open-minded :godmode:
 - 📫 How to reach me msumarok@gmail.com
