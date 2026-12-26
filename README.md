@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Mares
-- 👀 I’m interested in JS, Svelte, React, Node.js, Pixi.js, C, C++, Python, Godot and GameDev in general.
+- 👀 I’m interested in JS, Svelte, React, Node.js, C, C++, Python, Godot and GameDev in general.
 - 🎮 Creating my own action RPG atm
 - 🤘 Also actively learning modern Platform and Security approaches
 - 🎓 Bachelor of Computer Science
